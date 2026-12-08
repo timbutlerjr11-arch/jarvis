@@ -2,7 +2,7 @@
 
 A personal assistant system built on Claude: scheduled AI agents that research, organize and report, backed by Obsidian knowledge vaults and a command dashboard.
 
-**Status:** in development. I use it daily; the code and configuration are being cleaned up and sanitized before they are published here.
+**Status:** in development. The code and configuration are being cleaned up and sanitized before they are published here.
 
 ## What it does
 
@@ -22,11 +22,11 @@ Scheduler -> Orchestrator agent -> Worker agents (research, archive, drafting)
                            Dashboards (Mission Control)
 ```
 
-## Why it matters for IT and security work
+## Skills it exercises
 
-- Scheduling, automation and monitoring of unattended jobs
-- Least-privilege thinking: each agent gets only the access its job needs
-- Structured logging of what every agent did and when
+- Scheduling and automating unattended jobs
+- Designing multi-step workflows across several agents
+- Keeping structured, searchable records in Markdown
 
 ## Roadmap
 
